@@ -1,5 +1,5 @@
 {
-  "name": "levanter",
+  "name": "ROYALSHADOW",
   "version": "6.2.7",
   "description": "Levanter — a powerful multi-session WhatsApp bot built on Baileys, with a plugin system, group moderation, media tools, and an API for sending and receiving messages via webhooks.",
   "keywords": [
@@ -24,8 +24,8 @@
   ],
   "main": "index.js",
   "scripts": {
-    "start": "pm2 start . --attach --name levanter",
-    "docker": "pm2-runtime start . --name levanter",
+    "start": "pm2 start . --attach --name ROYAL SHADOW",
+    "docker": "pm2-runtime start . --name ROYAL SHADOW",
     "stop": "pm2 stop levanter",
     "postinstall": "node -e \"try { require('sharp') } catch (e) { process.exit(1); }\" || yarn add --ignore-engines sharp@0.34.5"
   },
